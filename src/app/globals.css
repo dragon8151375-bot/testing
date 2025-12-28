@@ -1,0 +1,22 @@
+@import url('https://fonts.googleapis.com/css2?family=Lato:wght@400;700&display=swap');
+@import "tailwindcss";
+
+* {
+  font-family: 'Lato', sans-serif;
+}
+#page::-webkit-scrollbar,
+html::-webkit-scrollbar,
+body::-webkit-scrollbar {
+  display: none;
+}
+
+#page, html, body {
+  -ms-overflow-style: none;  
+  scrollbar-width: none;     
+}
+
+
+:root {
+  --gold: 42 52% 54%; 
+}
+

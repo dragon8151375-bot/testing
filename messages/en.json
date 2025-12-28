@@ -1,0 +1,375 @@
+{
+  "HomePage": {
+    "hero": {
+      "headline": "Empowering Saudi Arabia's Energy Future",
+      "tagLine": "Professional Drilling Consultancy Services for the Oil & Gas Industry",
+      "subheading": "Expert petroleum consultation services designed for the Kingdom's ambitious energy sector. We combine deep industry knowledge with strategic insight to help you achieve operational excellence.",
+      "ctaServices": "Explore Our Services",
+      "ctaConsultation": "Schedule a Consultation"
+    },
+    "serviceOverview": {
+      "title": "Our Core Expertise",
+      "items": [
+        {
+          "topTitle": "Drilling Engineering Consultation",
+          "title": "Drilling Engineering Excellence",
+          "description": "From well design to execution, we provide technical expertise that optimizes your drilling operations. Our team works alongside yours to ensure safe, efficient, and cost-effective drilling projects that meet Saudi Arabia's highest industry standards.",
+          "benefits": ["Reduce NPT", "Improve Safety", "Optimize Costs"]
+        },
+        {
+          "topTitle": "Performance Optimization",
+          "title": "Operational Performance Enhancement",
+          "description": "Transform your operational data into strategic advantages. We analyze drilling performance, identify bottlenecks, and deliver practical recommendations that boost efficiency, reduce downtime, and maximize your return on investment.",
+          "benefits": [
+            "Data-Driven",
+            "Proven Results",
+            "Continuous Improvement"
+          ]
+        },
+        {
+          "topTitle": "Well Planning & Feasibility",
+          "title": "Strategic Well Planning",
+          "description": "Success starts with solid planning. Our comprehensive feasibility studies and well planning services ensure your projects are built on thorough analysis, realistic projections, and strategic thinking aligned with Saudi Arabia's energy vision.",
+          "benefits": [
+            "Risk Mitigation",
+            "Clear Roadmaps",
+            "Informed Decisions"
+          ]
+        }
+      ]
+    },
+    "aboutSnapshot": {
+      "title": "About Us",
+      "heading": "Your Trusted Partner in Petroleum Excellence",
+      "content": "At ALSABR-PETRO, we understand the unique challenges and opportunities within Saudi Arabia's dynamic energy landscape. With years of specialized experience in the Kingdom's petroleum sector, we deliver practical, results-driven consultation services that help our clients navigate complex technical and operational decisions with confidence.",
+      "subContent": "Our approach is simple: listen to your needs, leverage our expertise, and provide clear, actionable solutions that drive real value."
+    }
+  },
+  "nav": {
+    "home": "Home",
+    "about": "About Us",
+    "services": "Services",
+    "blog": "Blog",
+    "primecore": "Primecore X Finance",
+    "veridian": "Veridian Climate Trust",
+    "contact": "Contact"
+  },
+  "Footer": {
+    "company": {
+      "title": "TEIC Global",
+      "description": "Trusted financial guidance across Africa with pan-African expertise and digital-first approach."
+    },
+    "social": {
+      "title": "Follow Us",
+      "description": "Stay updated with our latest insights and updates",
+      "twitter": "Twitter",
+      "linkedin": "LinkedIn",
+      "facebook": "Facebook",
+      "telegram": "Telegram"
+    },
+    "links": {
+      "title": "Quick Links",
+      "home": "Home",
+      "services": "Services",
+      "primecore": "Primecore X Finance",
+      "veridian": "Veridian Climate Trust",
+      "about": "About Us",
+      "blog": "Blog",
+      "contact": "Contact"
+    },
+    "services": {
+      "title": "Our Services",
+      "finance": "Corporate & Project Finance",
+      "debt": "Debt Structuring",
+      "escrow": "Escrow Services",
+      "banking": "Bank Account Setup",
+      "guarantees": "Guarantees & Collateral",
+      "advisory": "Transaction Advisory",
+      "due_diligence": "Investor Due Diligence"
+    },
+
+    "copyright": "TEIC Global. All rights reserved."
+  },
+  "ContactPage": {
+    "hero": {
+      "title": "Connect With Our",
+      "highlightedText": "Experts",
+      "subtitle": "Please fill in your details below. Fields marked with * are required. This helps our team understand your needs and respond with tailored solutions."
+    },
+    "form": {
+      "labels": {
+        "service": "Select Service *",
+        "servicePlaceholder": "-- Select a Service --",
+        "serviceOther": "Please specify your service *",
+        "industry": "Industry",
+        "industryPlaceholder": "-- Select Industry --",
+        "industryOther": "Please specify your industry",
+        "name": "Full Name *",
+        "email": "Email Address *",
+        "phone": "Phone Number *",
+        "company": "Company Name *",
+        "website": "Company Website",
+        "message": "Message / Details *",
+        "submit": "Send Message",
+        "submitting": "Sending..."
+      },
+      "options": {
+        "services": [
+          "GHG Accounting & Climate Performance Audits",
+          "Financial Intermediation in Carbon Credit Markets",
+          "Sustainable Finance & Green Instruments",
+          "Policy, Legal & Taxonomy Advisory",
+          "Government Partnership",
+          "PrimeCore Financing",
+          "Other"
+        ],
+        "industries": [
+          "Corporate",
+          "Government",
+          "Non-Profit",
+          "Financial Services",
+          "Education",
+          "Other"
+        ]
+      },
+      "messages": {
+        "success": "✓ Thank you! Your message has been sent successfully. We'll get back to you soon.",
+        "errors": {
+          "name": "Full Name is required",
+          "email": "Email is required",
+          "emailInvalid": "Enter a valid email",
+          "phone": "Phone Number is required",
+          "company": "Company Name is required",
+          "service": "Please select a service",
+          "serviceOther": "Please specify the service",
+          "industryOther": "Please specify the industry",
+          "message": "Message must be at least 10 characters",
+          "submit": "Failed to send message. Please try again."
+        }
+      }
+    },
+    "infoSection": {
+      "title": "Get In Touch",
+      "highlightedText": "Direct Contact",
+      "methods": [
+        {
+          "title": "Email",
+          "value": "contact@teicglobal.com",
+          "description": "Send us an email anytime"
+        },
+        {
+          "title": "Phone",
+          "value": "+237 XXX XXX XXX",
+          "description": "Call us during business hours"
+        },
+        {
+          "title": "WhatsApp",
+          "value": "+237 XXX XXX XXX",
+          "description": "Chat with us directly"
+        }
+      ]
+    },
+    "officesSection": {
+      "title": "Our",
+      "highlightedText": "Offices",
+      "availability": "Available for consultations during business hours",
+      "locations": [
+        {
+          "city": "Yaoundé",
+          "country": "Cameroon",
+          "description": "Headquarters and African operations hub for climate finance initiatives across the continent."
+        },
+        {
+          "city": "London",
+          "country": "United Kingdom",
+          "description": "European office serving international partners and global climate finance market connections."
+        }
+      ]
+    },
+    "blogCTA": {
+      "title": "Stay Updated With Our",
+      "highlightedText": "Latest Insights",
+      "subtitle": "Join our newsletter to receive updates on new blog posts, insights, and climate finance resources.",
+      "button": "Go to Blog"
+    }
+  },
+  "ServicesPage": {
+    "hero": {
+      "title": "TEIC GLOBAL delivers integrated advisory services for",
+      "highlightedText": "governments & private sector",
+      "subtitle": "Navigate the transition toward net-zero economies with confidence. Our services respond to the urgency for compliance, market risks, and sustainable investment opportunities, helping governments, financial institutions, and corporations make impactful, measurable decisions."
+    },
+    "servicesSection": {
+      "title": "Our Services",
+      "highlightedText": "Explore",
+      "items": [
+        {
+          "title": "GHG Accounting & Climate Performance Audits",
+          "features": [
+            "Corporate and governmental GHG inventories",
+            "Baseline emissions reporting",
+            "Verification and assurance of carbon data",
+            "ESG metrics integration & sustainability impact assessments"
+          ],
+          "whyItMatters": "Compliance with the Paris Agreement and local taxonomies requires reliable GHG data and transparent disclosures. TEIC GLOBAL ensures accuracy and credibility at every step.",
+          "cta": "Book a Consultation"
+        },
+        {
+          "title": "Financial Intermediation in Carbon Credit Markets",
+          "features": [
+            "Structuring & brokerage of carbon assets",
+            "Credit verification & validation (VCS, Gold Standard, ART-TREES)",
+            "Monetization & pricing advisory",
+            "Carbon fund creation and syndication"
+          ],
+          "whyItMatters": "Carbon credits are becoming strategic financial assets. Our intermediation connects verified projects with credible buyers, unlocking liquidity and accelerating climate action.",
+          "cta": "Book a Consultation"
+        },
+        {
+          "title": "Sustainable Finance & Green Instruments",
+          "features": [
+            "Green bonds and loans aligned with KPIs & SPTs",
+            "Debt swaps for climate & nature",
+            "Climate-responsive SDG investor maps",
+            "ESG risk & compliance advisory for banks and governments"
+          ],
+          "whyItMatters": "Financial institutions face growing regulatory and market pressures to align portfolios with sustainability goals. We design and implement compliant instruments that drive both profit and impact.",
+          "cta": "Book a Consultation"
+        },
+        {
+          "title": "Policy, Legal & Taxonomy Advisory",
+          "features": [
+            "National & local green taxonomy frameworks",
+            "Sustainable banking regulation design",
+            "ESG reporting & disclosure frameworks",
+            "Civil society integration in climate governance"
+          ],
+          "whyItMatters": "Governments and regulators need robust policies to attract sustainable investment. TEIC GLOBAL's legal and compliance experts support the foundation of climate-aligned economies.",
+          "cta": "Book a Consultation"
+        }
+      ]
+    },
+    "cta": {
+      "title": "Let's turn your climate ambitions into measurable",
+      "highlightedText": "financial outcomes.",
+      "button": "Book a Consultation"
+    }
+  },
+
+  "AboutPage": {
+    "origin": {
+      "title": "Our Story",
+      "p1": "TEIC GLOBAL was founded to bridge the gap between sustainable development and financial sophistication in emerging economies. With Africa and developing countries at the heart of our mission, we combine advanced financial engineering with climate accountability.",
+      "p2": "Our commitment extends beyond traditional consultancy. We serve as an intermediary of trust, connecting verified climate projects, credible financial institutions, and policy frameworks that accelerate access to sustainable capital.",
+      "box": {
+        "title": "Founded on Trust",
+        "text": "Integrity in data, innovation in finance, and impact in outcomes."
+      }
+    },
+    "missionVision": {
+      "title": "Mission &",
+      "highlightedText": "Vision",
+      "mission": {
+        "title": "Our Mission",
+        "content": "To empower nations, institutions, and corporations to achieve their sustainability and climate goals through measurable financial instruments, verified GHG accounting, and transparent impact reporting."
+      },
+      "vision": {
+        "title": "Our Vision",
+        "content": "A world where financial integrity drives environmental progress, and where developing economies participate in global climate finance on equal footing with institutional credibility."
+      }
+    },
+    "founderMessage": {
+      "title": "Message from Our Founder",
+      "p1": "At <span class='font-semibold text-[#0B1E3F]'>TEIC GLOBAL</span>, we believe the transition to a low-carbon economy is not only an environmental imperative—it is a financial and strategic opportunity.",
+      "p2": "I founded this firm with a clear mission: to bridge the divide between sustainability ambitions and actionable financial strategies, ensuring that developing economies, investors, and governments can participate in global climate finance on equal footing.",
+      "p3": "Our work goes beyond traditional consultancy. We serve as an intermediary of trust—connecting verified climate projects, credible financial institutions, and policy frameworks that accelerate access to sustainable capital. Through a combination of <span class='font-semibold'>GHG accounting excellence</span>, <span class='font-semibold'> climate performance auditing</span>, and innovative financial structuring, we ensure that climate action becomes measurable and bankable.",
+      "p4": "TEIC GLOBAL’s strength lies in its multidisciplinary team: former investment bankers, structured finance architects, carbon verification specialists, ESG policy advisors, and sovereign risk analysts. Together, we unite actuarial precision, financial compliance, and forward-thinking climate governance.",
+      "box": {
+        "title": "Our Commitment to You",
+        "text": "Integrity in data, innovation in finance, and impact in outcomes."
+      },
+      "p5": "Whether you represent a government aligning its NDCs, a financial institution seeking credible ESG portfolios, or an enterprise developing climate-positive projects—TEIC GLOBAL provides the advisory foundation and financial pathways that turn commitments into capital.",
+      "p6": "This is not consultancy as usual; it is climate finance with precision, credibility, and purpose.",
+      "signature": {
+        "name": "Steeve Towa",
+        "title": "Founder & CEO, TEIC GLOBAL"
+      }
+    },
+    "expertise": {
+      "title": "Our Expertise",
+      "highlightedText": "Areas of Excellence",
+      "items": [
+        {
+          "title": "Climate Finance Auditing",
+          "description": "Rigorous assessment and verification of climate finance mechanisms and performance metrics."
+        },
+        {
+          "title": "Carbon Markets Advisory",
+          "description": "Strategic guidance on structuring, verification, and monetization of carbon assets."
+        },
+        {
+          "title": "ESG Policy Development",
+          "description": "Comprehensive framework design for environmental, social, and governance compliance."
+        },
+        {
+          "title": "Structured Green Finance Instruments",
+          "description": "Innovative financial products aligned with sustainability goals and ESG mandates."
+        },
+        {
+          "title": "Sustainable Banking Advisory",
+          "description": "Portfolio alignment and regulatory compliance solutions for financial institutions."
+        },
+        {
+          "title": "Sovereign Risk & Compliance",
+          "description": "National-level climate finance strategy and international compliance framework support."
+        }
+      ]
+    },
+    "impactGoals": {
+      "title": "Our",
+      "highlightedText": "Impact Goals",
+      "subtitle": "Our ambition is to become the reference firm for climate finance and performance audits in emerging markets—helping governments align their NDCs, enabling corporations to achieve ESG credibility, and empowering investors to access verified, high-integrity carbon assets.",
+      "intersectionText": "Where Finance, Sustainability, and Compliance Intersect"
+    },
+    "cta": {
+      "title": "Ready to Partner with",
+      "highlightedText": "TEIC GLOBAL?",
+      "subtitle": "Discover how our expertise in climate finance, GHG accounting, and sustainable finance can advance your organization's goals.",
+      "primaryButton": "Request a Consultation",
+      "secondaryButton": "Explore Our Services"
+    }
+  },
+  "contact": {
+    "title": "Contact Us",
+    "address": "Yaoundé, CENTRE, BP 8126, Cameroon",
+    "phone": "+237 242 01 63 27",
+    "whatsapp": "237 622 02 25 92",
+    "email": "contact@teicglobal.com",
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/teic-global",
+      "twitter": "https://twitter.com/teic_global",
+      "facebook": "https://www.facebook.com/teicglobal",
+      "youtube": "https://www.youtube.com/@teicglobal"
+    }
+  },
+  "EmailSignup": {
+    "title": "Get the Ebook (Free)",
+    "placeholder": "Enter your email address",
+    "button": "Get Free Guide",
+    "leadbutton": "Get Email Tips",
+    "submitting": "Sending...",
+    "disclaimer": "We respect your privacy. Your information is safe and will never be shared.",
+    "successModal": {
+      "title": "Thank You!",
+      "message": "Your guide is ready to download.",
+      "download": "Download '5 Mistakes African Investors Make' PDF",
+      "close": "Close"
+    }
+  },
+  "toastMessages": {
+    "successSubmission": "Thanks for Contacting we will get you in touch",
+    "emptyEmailError": "Please enter your email address",
+    "invalidEmailError": "Please enter a valid email address",
+    "failedSubmission": "Failed to submit. Please try again."
+  }
+}
